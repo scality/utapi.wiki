@@ -1,5 +1,3 @@
-# Using Utapi to gather utilization metrics
-
 To make a successful request to Utapi you would need
 
  1. [IAM user with a policy giving access to Utapi](#iam-user-with-a-policy-giving-access-to-utapi)
