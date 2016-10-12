@@ -93,7 +93,7 @@ Usage: list_bucket_metrics [options]
     -p, --port <port>             Port of the server
     --ssl                         Enable ssl
     -v, --verbose
-    ```
+```
 
 A typical call to list metrics for a bucket `demo` to Utapi in a https enabled deployment would be
 
