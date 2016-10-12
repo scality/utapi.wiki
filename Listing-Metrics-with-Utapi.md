@@ -69,7 +69,7 @@ http://docs.aws.amazon.com/general/latest/gr/sigv4-signed-request-examples.html
 
 **or**
 
-You can use a nifty command line tool available in Scality's S3. You can git clone S3 repo or docker exec into the S3 container and type
+You can use a nifty command line tool available in Scality's S3. You can git clone S3 repo or docker exec into the S3 container and type.
 
 ```bash
 node bin/list_bucket_metrics
