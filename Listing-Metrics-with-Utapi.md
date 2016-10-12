@@ -114,7 +114,7 @@ Unix timestamp: 1476232525320
 
 Here's a typical JS method to get start timestamp
 ```javascript
-getStartTimestamp(t) {
+function getStartTimestamp(t) {
     const time = new Date(t);
     const minutes = time.getMinutes();
     const timestamp = time.setMinutes((minutes - minutes % 15), 0, 0);
@@ -132,7 +132,7 @@ End time needs to be normalized to the nearest 15 minute end interval with secon
 Here's a typical JS method to get end timestamp
 
 ```javascript
-getEndTimestamp(t) {
+function getEndTimestamp(t) {
     const time = new Date(t);
     const minutes = time.getMinutes();
     const timestamp = time.setMinutes((minutes - minutes % 15) + 15, 0, -1);
