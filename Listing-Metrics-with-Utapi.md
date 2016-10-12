@@ -102,8 +102,6 @@ Both start and end times are time expressed as UNIX epoch timestamps.
 
 Keep in mind, since Utapi metrics are normalized to the nearest 15 min. interval, so start time and end time need to be in specific format as follows.
 
-Let's say we want to get metrics for an hour valid timestamps for would be
-
 **Start time**
 
 Start time needs to be normalized to the nearest 15 minute interval with seconds and milliseconds set to 0. So valid start timestamps would look something like `09:00:00:000`, `09:15:00:000`, `09:30:00:000` and `09:45:00:000`.
