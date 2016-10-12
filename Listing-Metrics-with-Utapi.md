@@ -1,25 +1,31 @@
 # Using Utapi to gather utilization metrics
 
 To make a successful request to Utapi you would need
+
  1. [IAM user with a policy giving access to Utapi](#iam-user-with-a-policy-giving-access-to-utapi)
  2. [Sign request with Auth V4](#signing-request-with-auth-v4)
 
 
 ### IAM user with a policy giving access to Utapi
 Note: The examples here use AWS CLI but any AWS SDK is capable of these actions.
+
 1. Create an IAM user
 
-    `aws iam --endpoint-url <endpoint> create-user --user-name utapiuser`
+    ```
+    aws iam --endpoint-url <endpoint> create-user --user-name utapiuser
+    ```
 
 2. Create access key for the user
 
-    `aws iam --endpoint-url <endpoint> create-access-key --user-name utapiuser`
+    ```
+    aws iam --endpoint-url <endpoint> create-access-key --user-name utapiuser
+    ```
 
 3. Create a managed IAM policy
 
     ```
     aws iam --endpoint-url <endpoint> create-policy --policy-name utapipolicy \
-        --policy-document file://utapipolicy.json
+     --policy-document file://utapipolicy.json
     ```
 
     sample utapi policy
@@ -45,11 +51,11 @@ Note: The examples here use AWS CLI but any AWS SDK is capable of these actions.
 4. Attach user to the managed policy
 
     ```
-    aws --endpoint-url <endpoint> iam  attach-user-policy \
-        --user-name utapiuser --policy-arn <policy arn>
+    aws --endpoint-url <endpoint> iam  attach-user-policy --user-name utapiuser --policy-arn <policy arn>
     ```
 Now the user `utapiuser` has access to ListMetrics request in Utapi on all
 buckets.
+
 
 ### Signing request with Auth V4
 
