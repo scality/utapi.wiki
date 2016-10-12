@@ -107,7 +107,9 @@ Keep in mind, since Utapi metrics are normalized to the nearest 15 min. interval
 Start time needs to be normalized to the nearest 15 minute interval with seconds and milliseconds set to 0. So valid start timestamps would look something like `09:00:00:000`, `09:15:00:000`, `09:30:00:000` and `09:45:00:000`.
 
 For example
+
 Date: Tue Oct 11 2016 17:35:25 GMT-0700 (PDT)
+
 Unix timestamp: 1476232525320
 
 Here's a typical JS method to get start timestamp
