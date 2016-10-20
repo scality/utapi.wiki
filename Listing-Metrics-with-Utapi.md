@@ -23,15 +23,10 @@ Note: The examples here use AWS CLI but any AWS SDK is capable of these actions.
 
 3. Create a managed IAM policy
 
-    ```
-    aws iam --endpoint-url <endpoint> create-policy --policy-name utapipolicy \
-     --policy-document file://utapipolicy.json
-    ```
-
     sample utapi policy
 
     ```json
-
+    cat - > utapipolicy.json <<EOF
     {
     	"Version": "2012-10-17",
     	"Statement": [
@@ -43,11 +38,36 @@ Note: The examples here use AWS CLI but any AWS SDK is capable of these actions.
     		}
     	]
     }
+    EOF
     ```
+
     The user can also be restricted to only some buckets
     (foo bucket for example) by changing the `Resource` property to
     `"Resource": "arn:scality:utapi:::buckets/foo"`
 
+    ```
+    aws iam --endpoint-url <endpoint> create-policy --policy-name utapipolicy \
+     --policy-document file://utapipolicy.json
+    ```
+    A sample output of the above command would look like
+    
+    ```json
+    {
+        "Policy": {
+            "PolicyName": "utapipolicy",
+            "CreateDate": "2017-06-01T19:31:18.620Z",
+            "AttachmentCount": 0,
+            "IsAttachable": true,
+            "PolicyId": "ZXR6A36LTYANPAI7NJ5UV",
+            "DefaultVersionId": "v1",
+            "Path": "/",
+            "Arn": "arn:aws:iam::0123456789012:policy/utapipolicy",
+            "UpdateDate": "2017-06-01T19:31:18.620Z"
+        }
+    }
+    ```
+
+    The arn property of the response, which we call <policy arn>, will be used in the next step to attach the policy to the user.
 4. Attach user to the managed policy
 
     ```
