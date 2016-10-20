@@ -90,9 +90,8 @@ http://docs.aws.amazon.com/general/latest/gr/sigv4-signed-request-examples.html
 **or**
 
 You can use a nifty command line tool available in Scality's S3.
-You can git clone S3 repo from here https://github.com/scality/S3.git and follow the instructions in README to install the dependencies. 
 
-or
+You can git clone S3 repo from here https://github.com/scality/S3.git and follow the instructions in README to install the dependencies. 
 
 If you have S3 running inside a docker container you can docker exec into the S3 container as
 
