@@ -7,6 +7,8 @@ To make a successful request to Utapi you would need
 ### IAM user with a policy giving access to Utapi
 Note: The examples here use AWS CLI but any AWS SDK is capable of these actions.
 
+**endpoint-url:** This would be `https://<host>:<port>` where your Identity(IAM) Server is running.
+
 1. Create an IAM user
 
     ```
