@@ -130,7 +130,7 @@ A typical call to list metrics for a bucket `demo` to Utapi in a https enabled d
 ```
 node bin/list_bucket_metrics -a myAccessKey -k mySecretKey -b demo -s 1476231300000 -h 127.0.0.1 -p 8100 -ssl
 ```
-Both start and end times are time expressed as UNIX epoch timestamps.
+Both start and end times are time expressed as UNIX epoch timestamps **expressed in milliseconds**.
 
 Keep in mind, since Utapi metrics are normalized to the nearest 15 min. interval, so start time and end time need to be in specific format as follows.
 
@@ -142,7 +142,7 @@ For example
 
 Date: Tue Oct 11 2016 17:35:25 GMT-0700 (PDT)
 
-Unix timestamp: 1476232525320
+Unix timestamp (milliseconds): 1476232525320
 
 Here's a typical JS method to get start timestamp
 ```javascript
