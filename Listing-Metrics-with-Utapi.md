@@ -128,7 +128,7 @@ Usage: list_bucket_metrics [options]
 A typical call to list metrics for a bucket `demo` to Utapi in a https enabled deployment would be
 
 ```
-node bin/list_bucket_metrics -a myAccessKey -k mySecretKey -b demo -s 1476231300000 -h 127.0.0.1 -p 8100 -ssl
+node bin/list_bucket_metrics -a myAccessKey -k mySecretKey -b demo -s 1476231300000 -h 127.0.0.1 -p 8100 --ssl
 ```
 Both start and end times are time expressed as UNIX epoch timestamps **expressed in milliseconds**.
 
@@ -158,7 +158,7 @@ This would format the start time timestamp to `1476231300000`
 
 **End time**
 
-End time needs to be normalized to the nearest 15 minute end interval with seconds and milliseconds set to 59 and 999 respectively. So valid start timestamps would look something like `09:14:59:999`, `09:29:59:999`, `09:44:59:999` and `09:59:59:999`.
+End time needs to be normalized to the nearest 15 minute end interval with seconds and milliseconds set to 59 and 999 respectively. So valid end timestamps would look something like `09:14:59:999`, `09:29:59:999`, `09:44:59:999` and `09:59:59:999`.
 
 
 Here's a typical JS method to get end timestamp
